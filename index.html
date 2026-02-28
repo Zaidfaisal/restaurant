@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aura Kitchen | Modern Culinary Excellence</title>
+    <meta name="description"
+        content="Experience modern culinary excellence at Aura Kitchen. Premium food, artisanal ingredients, and an unforgettable dining experience.">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;700&family=Playfair+Display:wght@700;900&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Navigation -->
+    <nav id="navbar">
+        <div class="container nav-content">
+            <a href="#" class="logo">Aura <span>Kitchen</span></a>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#menu">Menu</a></li>
+                <li><a href="#about">Our Story</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="menu-toggle" id="mobile-menu">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+            <div class="nav-cta">
+                <a href="#menu" class="btn btn-outline">Order Now</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header id="home" class="hero">
+        <div class="container hero-grid">
+            <div class="hero-text animate-fade-up">
+                <h1>Taste the Art of <span class="highlight">Fine Living</span></h1>
+                <p>Aura Kitchen brings you a fusion of artisanal ingredients and modern culinary techniques. Handcrafted
+                    with passion, served with elegance.</p>
+                <div class="btn-group">
+                    <a href="#menu" class="btn btn-primary">Explore Menu</a>
+                    <a href="#about" class="btn btn-outline">Learn More</a>
+                </div>
+            </div>
+            <div class="hero-image animate-fade-up" style="animation-delay: 0.2s;">
+                <div id="hero-img-container" class="img-wrapper">
+                    <img src="assets/biryani.jpg" alt="Signature Biryani">
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Featured Menu -->
+    <section id="menu" class="menu-section">
+        <div class="container text-center">
+            <h2 class="animate-fade-up">Our Featured <span class="highlight">Creations</span></h2>
+            <p class="section-subtitle animate-fade-up">Discover our curated selection of signature dishes.</p>
+
+            <div class="menu-grid" id="menu-items">
+                <!-- Biryani -->
+                <div class="menu-card animate-fade-up">
+                    <div class="menu-card-img">
+                        <img src="assets/biryani.jpg" alt="Biryani">
+                    </div>
+                    <div class="menu-card-content">
+                        <div class="menu-card-header">
+                            <h3>Aromatic Biryani</h3>
+                            <span class="price">Rs. 1,200</span>
+                        </div>
+                        <p>Long-grain basmati rice cooked with tender meat and exotic spices.</p>
+                        <div class="menu-card-footer">
+                            <button class="btn btn-outline add-to-cart" data-name="Biryani" data-price="1200">Add to
+                                Order</button>
+                        </div>
+                    </div>
+                </div>
+                <!-- Karahi -->
+                <div class="menu-card animate-fade-up" style="animation-delay: 0.1s;">
+                    <div class="menu-card-img">
+                        <img src="assets/karahi.jpg" alt="Karahi">
+                    </div>
+                    <div class="menu-card-content">
+                        <div class="menu-card-header">
+                            <h3>Spicy Karahi</h3>
+                            <span class="price">Rs. 2,200</span>
+                        </div>
+                        <p>Traditional wok-cooked specialty with fresh tomatoes and ginger.</p>
+                        <div class="menu-card-footer">
+                            <button class="btn btn-outline add-to-cart" data-name="Karahi" data-price="2200">Add to
+                                Order</button>
+                        </div>
+                    </div>
+                </div>
+                <!-- Kofta -->
+                <div class="menu-card animate-fade-up" style="animation-delay: 0.2s;">
+                    <div class="menu-card-img">
+                        <img src="assets/kofta.jpg" alt="Kofta">
+                    </div>
+                    <div class="menu-card-content">
+                        <div class="menu-card-header">
+                            <h3>Royal Kofta</h3>
+                            <span class="price">Rs. 1,500</span>
+                        </div>
+                        <p>Silky meatballs in a rich, spicy gravy garnished with fresh herbs.</p>
+                        <div class="menu-card-footer">
+                            <button class="btn btn-outline add-to-cart" data-name="Kofta" data-price="1500">Add to
+                                Order</button>
+                        </div>
+                    </div>
+                </div>
+                <!-- Aloo Keema -->
+                <div class="menu-card animate-fade-up">
+                    <div class="menu-card-img">
+                        <img src="assets/keema aloo.jpg" alt="Aloo Keema">
+                    </div>
+                    <div class="menu-card-content">
+                        <div class="menu-card-header">
+                            <h3>Aloo Keema</h3>
+                            <span class="price">Rs. 1,100</span>
+                        </div>
+                        <p>Minced meat and potatoes cooked with aromatic spices and green chilies.</p>
+                        <div class="menu-card-footer">
+                            <button class="btn btn-outline add-to-cart" data-name="Aloo Keema" data-price="1100">Add to
+                                Order</button>
+                        </div>
+                    </div>
+                </div>
+                <!-- White Karahi -->
+                <div class="menu-card animate-fade-up" style="animation-delay: 0.1s;">
+                    <div class="menu-card-img">
+                        <img src="assets/white karahi.jpg" alt="White Karahi">
+                    </div>
+                    <div class="menu-card-content">
+                        <div class="menu-card-header">
+                            <h3>White Karahi</h3>
+                            <span class="price">Rs. 2,500</span>
+                        </div>
+                        <p>Creamy, yogurt-based gravy with tender chicken and subtle spices.</p>
+                        <div class="menu-card-footer">
+                            <button class="btn btn-outline add-to-cart" data-name="White Karahi" data-price="2500">Add
+                                to
+                                Order</button>
+                        </div>
+                    </div>
+                </div>
+                <!-- Daal -->
+                <div class="menu-card animate-fade-up" style="animation-delay: 0.2s;">
+                    <div class="menu-card-img">
+                        <img src="assets/daal.jpg" alt="Daal">
+                    </div>
+                    <div class="menu-card-content">
+                        <div class="menu-card-header">
+                            <h3>Tarka Daal</h3>
+                            <span class="price">Rs. 700</span>
+                        </div>
+                        <p>Slow-cooked yellow lentils with a tempering of garlic and cumin.</p>
+                        <div class="menu-card-footer">
+                            <button class="btn btn-outline add-to-cart" data-name="Daal" data-price="700">Add to
+                                Order</button>
+                        </div>
+                    </div>
+                </div>
+                <!-- Pulao -->
+                <div class="menu-card animate-fade-up">
+                    <div class="menu-card-img">
+                        <img src="assets/pulao.jpg" alt="Pulao">
+                    </div>
+                    <div class="menu-card-content">
+                        <div class="menu-card-header">
+                            <h3>Yakhni Pulao</h3>
+                            <span class="price">Rs. 900</span>
+                        </div>
+                        <p>Fragrant rice pilaf cooked in a savory broth with mild spices.</p>
+                        <div class="menu-card-footer">
+                            <button class="btn btn-outline add-to-cart" data-name="Pulao" data-price="900">Add to
+                                Order</button>
+                        </div>
+                    </div>
+                </div>
+                <!-- Daal Mash -->
+                <div class="menu-card animate-fade-up" style="animation-delay: 0.1s;">
+                    <div class="menu-card-img">
+                        <img src="assets/daal mash.jpg" alt="Daal Mash">
+                    </div>
+                    <div class="menu-card-content">
+                        <div class="menu-card-header">
+                            <h3>Royal Daal Mash</h3>
+                            <span class="price">Rs. 800</span>
+                        </div>
+                        <p>Specialty white lentils cooked with butter and aromatic spices.</p>
+                        <div class="menu-card-footer">
+                            <button class="btn btn-outline add-to-cart" data-name="Daal Mash" data-price="800">Add to
+                                Order</button>
+                        </div>
+                    </div>
+                </div>
+                <!-- Mix Sabzi -->
+                <div class="menu-card animate-fade-up" style="animation-delay: 0.2s;">
+                    <div class="menu-card-img">
+                        <img src="assets/mix sabzi.jpg" alt="Mix Sabzi">
+                    </div>
+                    <div class="menu-card-content">
+                        <div class="menu-card-header">
+                            <h3>Mix Sabzi</h3>
+                            <span class="price">Rs. 850</span>
+                        </div>
+                        <p>Fresh seasonal vegetables cooked in a rich blend of traditional spices.</p>
+                        <div class="menu-card-footer">
+                            <button class="btn btn-outline add-to-cart" data-name="Mix Sabzi" data-price="850">Add to
+                                Order</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about-section">
+        <div class="container about-grid">
+            <div class="about-image animate-fade-up">
+                <div class="img-wrapper about-img-wrapper">
+                    <img src="assets/white karahi.jpg" alt="Our Specialities" style="filter: brightness(0.8);">
+                </div>
+            </div>
+            <div class="about-content animate-fade-up" style="animation-delay: 0.2s;">
+                <h2>Crafting Memories <span class="highlight">Since 2015</span></h2>
+                <p>At Aura Kitchen, we believe that food is more than just sustenance—it's an experience that brings
+                    people together. Our journey started with a simple passion for fresh, locally-sourced ingredients
+                    and has grown into a culinary sanctuary.</p>
+                <p>Every dish is a canvas, and our chefs are artists dedicated to the craft of flavor. Join us in
+                    celebrating the art of fine dining in a modern, welcoming atmosphere.</p>
+                <a href="#menu" class="btn btn-primary">Order Now</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section">
+        <div class="container">
+            <h2 class="text-center animate-fade-up">Get in <span class="highlight">Touch</span></h2>
+            <div class="contact-grid">
+                <div class="contact-info animate-fade-up">
+                    <div>
+                        <h3>Location</h3>
+                        <p>123 Culinary Boulevard, Foodie City, FC 45678</p>
+                    </div>
+                    <div>
+                        <h3>Hours</h3>
+                        <p>Mon - Fri: 11am - 10pm<br>Sat - Sun: 10am - 11pm</p>
+                    </div>
+                    <div>
+                        <h3>Contact</h3>
+                        <p>hello@aurakitchen.com<br>+1 (555) 123-4567</p>
+                    </div>
+                </div>
+                <div class="contact-form animate-fade-up" style="animation-delay: 0.2s;">
+                    <form action="#">
+                        <div class="form-group">
+                            <label>Name</label>
+                            <input type="text" placeholder="Your Name">
+                        </div>
+                        <div class="form-group">
+                            <label>Email</label>
+                            <input type="email" placeholder="Your Email">
+                        </div>
+                        <div class="form-group">
+                            <label>Message</label>
+                            <textarea rows="4" placeholder="How can we help?"></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary" style="width: 100%;">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Shopping Cart Drawer -->
+    <div id="cart-drawer" class="cart-drawer">
+        <div class="cart-header">
+            <h3>Your Order</h3>
+            <button id="close-cart" class="close-btn">&times;</button>
+        </div>
+        <div id="cart-items" class="cart-items">
+            <!-- Items will be injected here -->
+            <p class="empty-msg">Your cart is empty.</p>
+        </div>
+        <div class="cart-footer">
+            <div id="checkout-form" class="checkout-form" style="display: none; margin-bottom: 1.5rem;">
+                <h4 style="margin-bottom: 1rem; color: var(--color-primary);">Customer Info</h4>
+                <div class="form-group" style="margin-bottom: 0.8rem;">
+                    <input type="text" id="cust-name" placeholder="Name" required style="padding: 0.6rem;">
+                </div>
+                <div class="form-group" style="margin-bottom: 0.8rem;">
+                    <input type="tel" id="cust-phone" placeholder="Phone" required style="padding: 0.6rem;">
+                </div>
+                <div class="form-group">
+                    <textarea id="cust-address" placeholder="Address" rows="2" required
+                        style="padding: 0.6rem;"></textarea>
+                </div>
+            </div>
+            <div class="cart-total">
+                <span>Total:</span>
+                <span id="cart-total-price">Rs. 0</span>
+            </div>
+            <button id="checkout-btn" class="btn btn-primary" style="width: 100%;">Checkout</button>
+            <button id="submit-order" class="btn btn-primary" style="width: 100%; display: none;">Place Order</button>
+        </div>
+    </div>
+
+    <!-- Floating Cart Toggle -->
+    <div id="cart-toggle" class="cart-toggle">
+        <span class="cart-icon">🛒</span>
+        <span id="cart-count" class="cart-count">0</span>
+    </div>
+
+    <footer>
+        <div class="container">
+            <a href="#" class="logo">Aura <span>Kitchen</span></a>
+            <p>&copy; 2026 Aura Kitchen. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+
+</html>
